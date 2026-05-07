@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/keyDemo.dir/src/keyDemo.cpp.o  -o keyDemo   -L/home/unitree/unitree_sdk2/local_install/lib  -Wl,-rpath,/home/unitree/unitree_sdk2/local_install/lib /home/unitree/unitree_sdk2/local_install/lib/libunitree_sdk2.a -lddsc -lddscxx -lpthread 
